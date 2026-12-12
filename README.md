@@ -1,6 +1,15 @@
-# ECommerceGRPC · repositorio base del curso (Asincrónico 3, Clases 5 y 6)
+# TAREA 3
+
+## Integrantes
+
+- Hubert Hernández 
+- Minor Eduardo Quesada Grosso 
+- William Vargas Morales
+
+## ECommerceGRPC · repositorio base del curso (Asincrónico 3, Clases 5 y 6)
 
 Microservicios Resilientes con .NET Core y AWS, Nivel 2 (CPIC, 2026). Es el sistema de la Clase 4 ya resuelto: gateway REST con JWT, servicios gRPC, mensajería con SNS y SQS (LocalStack), Polly y la saga del pedido.
+
 
 ## Qué hace el workflow
 
